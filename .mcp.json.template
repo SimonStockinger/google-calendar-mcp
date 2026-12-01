@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "google-calendar": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/path/to/assignment2",
+        "run",
+        "python",
+        "server.py"
+      ],
+      "env": {
+        "GOOGLE_CREDENTIALS_PATH": "/path/to/assignment2/credentials.json",
+        "GOOGLE_TOKEN_PATH": "/path/to/assignment2/token.json"
+      }
+    }
+  }
+}

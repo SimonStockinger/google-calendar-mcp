@@ -1,0 +1,14 @@
+# Files
+assignment.md
+
+# Credentials
+credentials.json
+token.json
+
+
+# Dierectories
+.venv
+.pytest_cache
+__pycache__
+uv.lock
+.mcp.json
